@@ -1,0 +1,75 @@
+:root {
+  --ink: #101d34;
+  --blue: #205de0;
+  --slate: #475975;
+  font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--ink);
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: white;
+  padding: 24px 12px;
+}
+main { position: relative; text-align: center; }
+h1 {
+  margin: 0;
+  font: 400 clamp(2rem, 13.4vw, 7.5rem)/1.12 Georgia, "Times New Roman", serif;
+  white-space: nowrap;
+  letter-spacing: -.028em;
+  font-kerning: none;
+}
+h1 b { color: var(--blue); font: inherit; font-style: italic; letter-spacing: -.01em; margin-right: .045em }
+h1 span { display: inline-block; position: relative; }
+h1 i {
+  position: absolute;
+  inset: 0;
+  font: inherit;
+  color: #2977ee;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+}
+p {
+  margin: .85em 0 0;
+  font: 400 clamp(.875rem, 2.6vw, 1.05rem)/1.5 system-ui, sans-serif;
+  color: var(--slate);
+  letter-spacing: .14em;
+}
+.motto {
+  display: grid;
+  justify-content: center;
+  margin: clamp(18px, 3.6vh, 38px) auto 0;
+  min-height: 44px;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  padding: 0 6px;
+  overflow: hidden;
+  color: var(--ink);
+  font: 400 clamp(17px, 4.5vw, 23px)/1.85 "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  letter-spacing: .09em;
+  white-space: nowrap;
+}
+.motto:enabled { cursor: pointer }
+.motto:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px }
+.motto > span { grid-area: 1 / 1; padding-left: .55em; }
+.motto > span + span { visibility: hidden; }
+.motto span span { display: inline-block; }
+
+.portfolio {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 20px;
+  gap: 9px;
+  font-size: 15px;
+  color: var(--blue);
+  text-decoration: none;
+}
+.portfolio:hover { text-decoration: underline; text-underline-offset: 5px; }
+.portfolio:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }

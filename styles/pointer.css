@@ -1,0 +1,27 @@
+.light {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+}
+.light i {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: clamp(230px, 27vw, 400px);
+  aspect-ratio: 1;
+  background: radial-gradient(closest-side, #92ceff50, transparent);
+  will-change: transform;
+}
+.light i:nth-child(2) {
+  width: clamp(180px, 21vw, 320px);
+  background: radial-gradient(closest-side, #abcaff40, transparent);
+}
+.light i:last-child {
+  width: 32px;
+  border: 1px solid #5268b14a;
+  border-radius: 50%;
+  background: transparent;
+}
